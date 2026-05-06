@@ -1,0 +1,46 @@
+<%- include("partials/header") %>
+
+<section class="individual-monkey <%=monkey.class%>">
+    <div class="image">
+        <div>
+            <img src="<%=monkey.img%>" alt="">
+        </div>
+    </div>
+    <div class="class">
+        <div>
+            <p class="display-name">Name: <%=monkey.name%></p>
+            <p class="display-class">Class: <%=monkey.class%></p>
+        </div>
+    </div>
+    <div class="stats">
+        <div>
+            <p>Damage: <b><%=monkey.damage%></b></p>
+            <p>Pierce: <b><%=monkey.pierce%></b></p>
+            <p>Attack Speed: <b><%=monkey.attack_speed%></b></p>
+            <p>Range: <b><%=monkey.range%></b></p>
+            <p>Price: <b>$<%=monkey.price%>~</b></p>
+        </div>
+    </div>
+    <% if (monkey.desc) { %>
+    <div class="desc">
+        <div>
+            <p><b><%=monkey.desc%></b></p>
+        </div>
+    </div>
+    <% } %>
+    <% if (monkey.desc) { %>
+    <div class="extra-img">
+        <div>
+            <img src="/img/GifTest.gif" alt="Test">
+        </div>
+    </div>
+    <% } %>
+    <div class="text">
+        <div>
+            <p>This supposed to be more information about this specific monkey</p>
+            <img src="/img/Placeholder.gif" alt="Placeholder">
+        </div>
+    </div>
+</section>
+
+<%- include("partials/footer") %>

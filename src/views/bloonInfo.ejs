@@ -1,0 +1,48 @@
+<%- include("partials/header") %>
+
+<% function createCards(relation) { %>
+    <% relation.forEach(item => { %>
+        <div class="individual-bloon mini">
+            <h1><%=item[0]%>x <%=item[1].name%></h1>
+            <div class="img">
+                <a href="/bloon/<%=item[1].id%>"><img src="<%=item[1].img%>" alt="<%=item[1].name%>"></a>
+            </div>
+            <div class="rbe">
+                <img src="/img/Icons/rbe.png" alt="rbe">
+                <p><b><%=item[1].rbe%></b></p>
+            </div>
+        </div>
+    <% }) %>
+<% } %>
+
+<p class="quote"><b>"</b> <%=bloon.quote%> <b>"</b></p>
+<div class="frame">
+    <div class="individual-bloon">
+        <h1><%=bloon.name%></h1>
+        <div class="img">
+            <img src="<%=bloon.img%>" alt="<%=bloon.name%>">
+        </div>
+        <div class="rbe">
+            <img src="/img/Icons/rbe.png" alt="rbe">
+            <p><b><%=bloon.rbe%></b></p>
+        </div>
+        <h1>General</h1>
+        <p>Debut: <b><%=bloon.debut%></b></p>
+        <p>Popping Resistances: <b><%=bloon.pop_res%></b></p>
+        <p>Speed: <b><%=bloon.speed%></b></p>
+    </div>
+    <div class="child-parent">
+        <section class="childof">
+            <% if (bloon.child_of) { %>
+                <% createCards(child_of) %>
+            <% } %>
+        </section>
+        <section class="parentof">
+            <% if (bloon.parent_of) { %>
+                <% createCards(parent_of) %>
+            <% } %>
+        </section>
+    </div>
+</div>
+
+<%- include("partials/footer") %>

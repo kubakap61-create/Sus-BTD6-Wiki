@@ -1,0 +1,75 @@
+@use "../variables" as *;
+
+.monkey-container {
+    display: flex;
+    padding: 10px;
+    flex-wrap: wrap;
+    div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 200px;
+        height: auto;
+        border-radius: 17%;
+        background-color: gray;
+        margin: 10px;
+        div {
+            border-radius: 15%;
+            background-color: gray;
+            width: 90%;
+            height: 95%;
+            outline: 5px solid black;
+            a {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-decoration: none;
+                &:hover {
+                    opacity: .75;
+                }
+                img {
+                    width: auto;
+                    height: 120px;
+                }
+                p {
+                    font-size: 30px;
+                    font-family: Arial, Helvetica, sans-serif;
+                    color: rgb(21, 209, 21);
+                }
+            }
+        }
+    }
+
+    .Primary-Monkey {
+        background-color: $primary-card-color;
+        div {
+            background-color: $primary-card-color;
+            outline: 5px solid $primary-card-color-outline;
+
+        }
+    }
+
+    .Military-Monkey {
+        background-color: $military-card-color;
+        div {
+            background-color: $military-card-color;
+            outline: 5px solid $military-card-color-outline;
+        }
+    }
+
+    .Magic-Monkey {
+        background-color: $magic-card-color;
+        div {
+            background-color: $magic-card-color;
+            outline: 5px solid $magic-card-color-outline;
+        }
+    }
+
+    .Support-Monkey {
+        background-color: $support-card-color;
+        div {
+            background-color: $support-card-color;
+            outline: 5px solid $support-card-color-outline;
+        }
+    }
+}

@@ -1,0 +1,53 @@
+@use "../variables" as *;
+
+.bloons-container {
+    display: flex;
+    padding: 10px;
+    flex-wrap: wrap;
+    div {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        width: 200px;
+        height: auto;
+        border-radius: 17%;
+        background-color: $primary-card-color;
+        margin: 10px;
+        div {
+            border-radius: 15%;
+            background-color: $primary-card-color;
+            width: 90%;
+            height: 95%;
+            outline: 5px solid $primary-card-color-outline;
+            a {
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                text-decoration: none;
+                &:hover {
+                    opacity: .75;
+                }
+                img {
+                    width: auto;
+                    height: 120px;
+                }
+                div {
+                    margin: 0px;
+                    display: flex;
+                    flex-direction: row;
+                    outline: none;
+                    img {
+                        width: auto;
+                        height: 35px;
+                        margin-right: 20px;
+                    }
+                    p {
+                        font-size: 30px;
+                        font-family:Arial, Helvetica, sans-serif;
+                        color: black;
+                    }
+                }
+            }
+        }
+    }
+}

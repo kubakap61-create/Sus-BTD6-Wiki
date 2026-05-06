@@ -1,0 +1,23 @@
+@use "base/_reset";
+
+@use "components/monkey-container";
+@use "components/individual-monkey";
+@use "components/bloons-container";
+@use "components/individual-bloon";
+
+#MonkeysButton {
+    margin: 10px;
+    border: none;
+    background-color: transparent;
+    cursor: pointer;
+}
+
+#MonkeysImage {
+    height: 150px;
+    width: auto;
+    border-radius: 10%;
+}
+
+body {
+    background-color: #FF4848;
+}

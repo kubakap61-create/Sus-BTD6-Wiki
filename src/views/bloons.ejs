@@ -1,0 +1,22 @@
+<%- include("partials/header") %>
+
+<section class="bloons-container">
+    <% if (recipes && recipes.length > 0) { %>
+        <% recipes.forEach(recipe => { %>
+            <div>
+                <div>
+                    <a href="/bloon/<%= recipe.id %>">
+                        <img src="<%= recipe.img %>" alt="<%= recipe.id %>">
+                        <h1><%= recipe.name %></h1>
+                        <div>
+                            <img src="/img/Icons/rbe.png" alt="rbe">
+                            <p><%= recipe.rbe %></p>
+                        </div>
+                    </a>
+                </div>
+            </div> <!-- horrible div spam -->
+        <% }) %>
+    <% } %>
+</section>
+
+<%- include("partials/footer") %>

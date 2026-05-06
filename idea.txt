@@ -1,0 +1,50 @@
+--IDEA--
+Bloons TD 6 Wikipedia
+
+Concept: It shows all important information of balloons, monkeys, etc. 
+
+The header partial will have a title page, and two buttons which leads to monkeys info or bloons info.
+
+Bloons page:
+    - There are two sections of them which are basic bloons and M.O.A.B and all of them has buttons in then.
+    - Buttons of each bloons that shows basic info like red bloon equilavents, speed and debut.
+Individual bloon:
+    - Shows red bloon equilavents, speed, debut, immunity, parent of and child of. 
+    - (IMPORTANT, since SQL doesn't have list datatype, I must write a datatype text like "1 red bloon, 2 blue bloon", and then somehow get those information in the list)
+    - It has a quote on top of the page (below header) for example "Blue bloons move faster and have red bloons inside them."
+    - A quick detail about that bloon
+Monkeys page:
+    - It has couple sections of monkeys (primary, military, magic and support)
+    - Each button in sections just shows the name, picture and description of monkeys.
+Individual monkey:
+    - The price will always be dispayed as roughly amount of price (~200)
+    - Damage, Pierce, Attack Speed, Range and Damage Type will be displayed
+    - The upgrades has 3 sections, because there are 3 paths of upgrrades. They count as a button and link to yet another page, displaying changes in upgrades.
+Upgrades:
+    - It will just show a picture, roughly price, "unlucked at" and a quick description of what it does.
+
+Data:
+    * Bloon:
+        - rbe INT
+        - speed NUMERIC(5,2)
+        - debut INT
+        - child_of VARCHAR(255)
+        - parent_of VARCHAR(255)
+        - pop_resistance TEXT
+        - img VARCHAR(255)
+    * Monkeys
+        - damage INT
+        - pierce INT
+        - attack_speed NUMERIC(5,2)
+        - class (Primary, Military, etc.) VARCHAR(50)
+        - price INT
+        - damage_type VARCHAR(50)
+        - img VARCHAR(255)
+    * Upgrades
+        - monkey_id INT
+        - price INT
+        - unlocked_at INT
+        - description TEXT
+        - img VARCHAR(255)
+
+The footer partial has a settings button and a copyright symbol

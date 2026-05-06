@@ -1,0 +1,81 @@
+@use "../variables" as *;
+
+h1 {
+    font-size: 20px;
+    text-align: center;
+}
+
+p {
+    font-family: Arial, Helvetica, sans-serif;
+    line-height: 40px;
+    color: white;
+}
+
+.quote {
+    font-size: 20px;
+    color: black;
+    b {
+        font-size: 35px;
+    }
+}
+.frame {
+    display: flex;
+    flex-direction: row;
+    .individual-bloon {
+        background-color: $primary-card-color;
+        outline: 5px solid $primary-card-color;
+        border-radius: 10px;
+        width: 250px;
+        height: 575px;
+        h1 {
+            border-top-left-radius: 10px;
+            border-top-right-radius: 10px;
+            background-color: $primary-card-color-outline;
+            margin-top: -1px;
+        }
+        div {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+        }
+        .img {
+            img {
+                height: 125px;
+                width: auto;
+            }
+        }
+        .rbe {
+            p {
+                font-size: 30px;
+            };
+            img {
+                height: 40px;
+                width: auto;
+                padding-right: 15px;
+            }
+        }
+    }
+    .child-parent {
+        display: flex;
+        flex-direction: column;
+        justify-content: space-between;
+        padding: 0px 20px;
+
+        section {
+            display: flex;
+            flex-direction: row;
+        }
+    }
+    .mini {
+        height: 275px;
+        margin: 0px 10px;
+        .img {
+            a {
+                img {
+                    height: 125px;
+                    width: auto;   
+                }
+            }
+        }
+    }
+}

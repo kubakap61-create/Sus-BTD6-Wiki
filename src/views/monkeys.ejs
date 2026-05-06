@@ -1,0 +1,57 @@
+<%- include("partials/header") %>
+
+<% function createCard(recipe, getClass) { %>
+    <div class="<%=getClass %>-Monkey">
+        <div>
+            <a href="/monkey/<%= recipe.id %>">
+                <img class="" src="<%= recipe.img %>" alt="<%= recipe.id %>">
+                <h1><%= recipe.name %></h1>
+                <p>$<%= recipe.price %>~</p>
+            </a>
+        </div>
+    </div>
+<% } %>
+
+<!-- Yes I repeated it 4 times because I don't know what else I can do, I'm not doing seperate function for this -->
+
+<section class="monkey-container">
+    <% if (recipes && recipes.length > 0) { %>
+        <% recipes.forEach(recipe => { %>
+            <% if (recipe.class == "Primary") { %>
+                <% createCard(recipe, recipe.class); %>
+            <% } %>
+        <% }) %>
+    <% } %>
+</section>
+
+<section class="monkey-container">
+    <% if (recipes && recipes.length > 0) { %>
+        <% recipes.forEach(recipe => { %>
+            <% if (recipe.class == "Military") { %>
+                <% createCard(recipe, recipe.class); %>
+            <% } %>
+        <% }) %>
+    <% } %>
+</section>
+
+<section class="monkey-container">
+    <% if (recipes && recipes.length > 0) { %>
+        <% recipes.forEach(recipe => { %>
+            <% if (recipe.class == "Magic") { %>
+                <% createCard(recipe, recipe.class); %>
+            <% } %>
+        <% }) %>
+    <% } %>
+</section>
+
+<section class="monkey-container">
+    <% if (recipes && recipes.length > 0) { %>
+        <% recipes.forEach(recipe => { %>
+            <% if (recipe.class == "Support") { %>
+                <% createCard(recipe, recipe.class); %>
+            <% } %>
+        <% }) %>
+    <% } %>
+</section>
+
+<%- include("partials/footer") %>
